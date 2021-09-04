@@ -36,7 +36,7 @@ Bot qui joue tout seul à League of Legends permettant de :
 * Suivre les étapes suivantes
 
 ![Dimension de la fenetre](https://github.com/Steelataure/Bot-leveling-League-of-Legends/blob/league/Readme/fenetre.PNG 'Dimension de la fenetre')
-
+### LA TAILLE DEPEND DE LA TAILLE DE VOTRE ECRAN (essayer les 2 premières résolutions)
 
 ***
 
