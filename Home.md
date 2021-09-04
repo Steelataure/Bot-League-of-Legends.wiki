@@ -30,13 +30,8 @@ Bot qui joue tout seul à League of Legends permettant de :
 ## Conditions pour l'utiliser
 
 * Télécharger l'ensemble des fichiers
-* Ouvrir le projet et installer les modules nécessaires dans le terminal de votre IDE (exemple : Pycharm)
-```
-pip install pywin32 
-```
-```
-pip install pyautogui
-```
+
+
 * Avoir la fenêtre du client League of Legends à la bonne taille
 * Suivre les étapes suivantes
 
